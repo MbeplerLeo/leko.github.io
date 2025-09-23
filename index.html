@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seu Nome | Desenvolvedor Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e0e0e;
+      --text: #ffffff;
+      --muted: #888;
+      --primary: #33ff00;
+      --accent: #046b09;
+      --card-bg: #1a1a1a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      padding: 1rem 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: var(--text);
+      margin: 0 1.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      text-align: center;
+      background: linear-gradient(145deg, #111 0%, #000 100%);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      padding: 0.8rem 1.5rem;
+      border: 2px solid var(--primary);
+      background: none;
+      color: var(--primary);
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--primary);
+      color: #000;
+    }
+
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 4px solid var(--primary);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateX(10px);
+    }
+
+    .socials {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .socials a {
+      color: var(--primary);
+      margin: 0 10px;
+      font-size: 1.5rem;
+      transition: color 0.3s ease;
+    }
+
+    .socials a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      background: #000;
+      color: var(--muted);
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <h1>LEONARDO BEPLER</h1>
+    <p>Desenvolvedor Front-end • Criador de Experiências Digitais</p>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <h2>Sobre Mim</h2>
+    <div class="card">
+      <p>Sou um aluno do senac. Trabalho com HTML, CSS, JavaScript e GitHub Pages. Gosto de transformar ideias em experiências digitais memoráveis.</p>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos">
+    <h2> Projetos Recentes</h2>
+
+    <div class="card">
+      <h3> Portfólio Pessoal</h3>
+      <p>Landing page moderna publicada no GitHub Pages. Totalmente responsiva e com dark mode.</p>
+      <a href="#"> Ver Projeto</a>
+    </div>
+
+    <div class="card">
+      <h3>App de Tarefas</h3>
+      <p>Aplicação com JavaScript para gerenciar tarefas com armazenamento local.</p>
+      <a href="#"> Ver Projeto</a>
+    </div>
+
+    <div class="card">
+      <h3> Clone Netflix</h3>
+      <p>Interface com HTML, CSS Grid e efeitos interativos JS.</p>
+      <a href="#"> Ver Projeto</a>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2> Contato</h2>
+    <div class="card">
+      <p> GitHub: <a href="https://github.com/MbeplerLeo" target="_blank">https://github.com/MbeplerLeo</a></p>
+    </div>
+
+    <div class="socials">
+      <a href="https://github.com/MbeplerLeo" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Leonardo Bepler.</p>
+  </footer>
+
+</body>
+</html>
